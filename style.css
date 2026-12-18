@@ -1,16 +1,17 @@
+/* BG: c4cfce / Main: 27466a */
 body {
-  background: #fff;
-  color: #2d3748;
+  background: #c4cfce;
+  color: #27466a;
   font-family: 'Open Sans', sans-serif;
 }
 
 body.dark {
   background: #1a1a1a;
-  color: #f7fafc;
+  color: #c4cfce;
 }
 
 header, nav {
-  background: #fff;
+  background: #c4cfce;
 }
 
 .dark header, .dark nav {
@@ -83,4 +84,14 @@ header, nav {
   .lightroom {
     position: fixed;
   }
+}
+
+.image-card > div > div {
+  background: #ffffff;
+}
+
+body.dark .image-card > div > div {
+  background: #242424; 
+  color: #c4cfce;
+  border-top: 1px solid #3f3f46;
 }
