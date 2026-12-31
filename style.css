@@ -138,3 +138,8 @@ body.dark .image-card > div > div {
     justify-self: end;
   }
 }
+
+
+#works .image-card {
+    border: none;
+  }
