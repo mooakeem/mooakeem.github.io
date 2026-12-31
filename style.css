@@ -17,11 +17,11 @@ body {
 
 body.dark {
   background: #1a1a1a;
-  color: #c4cfce;
+  color: #ffffff;
 }
 
 header, nav {
-  background: #c4cfce;
+  background: #ffffff;
 }
 
 .dark header, .dark nav {
@@ -121,4 +121,20 @@ body.dark .image-card > div > div {
   background: #1a1a1a; 
   color: #c4cfce;
   border-top: 1px solid #3f3f46;
+}
+
+#works .image-card {
+  max-width: calc(min(28rem, 100% - 1rem) * var(--size, 1));
+}
+
+@media (min-width: 1024px) {
+  #works > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: start;
+  }
+
+  #works .image-card:nth-child(odd) {
+    justify-self: end;
+  }
 }
